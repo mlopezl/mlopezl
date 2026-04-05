@@ -1,24 +1,23 @@
-# 👋 Hi, I'm Maynor López  
+# Hi, I'm Maynor López  
 
-🎓 **Information Technology Engineering student**  
-💻 **Aspiring Full-Stack Web Developer** passionate about both front-end and back-end development  
+**Information Technology Engineering student**  
+**Aspiring Full-Stack Web Developer** passionate about both front-end and back-end development  
 
 ---
 
-### 🚀 About Me  
-- 🌱 I’m currently learning **React** 
-- 🧠 I enjoy building projects that combine design and functionality  
-- 🎯 My goal is to become a professional **Full-Stack Developer**  
+###  About Me  
+-  I’m currently learning **React** 
+-  I enjoy building projects that combine design and functionality  
+-  My goal is to become a professional **Full-Stack Developer**  
 
 ---
 
 ### 🛠️ Technologies & Tools  
 - **Frontend:** HTML, CSS, JavaScript, React, Tailwind CSS 
 
----
+- **Backend:** Node.js, Express, Postgress SQL 
 
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mlopezl&layout=compact&theme=radical)
+- **Tools & Environment:** Git, GitHub, Linux  
 
 ---
 
@@ -28,5 +27,5 @@
 
 ---
 
-⭐️ *“Every line of code is a step toward becoming better than yesterday.”*  
+*“Every line of code is a step toward becoming better than yesterday.”*  
 
